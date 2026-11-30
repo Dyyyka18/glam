@@ -1,0 +1,1 @@
+<div class="modalback" id="modalback"><div class="modal"><div class="modalhead"><h2 id="modalTitle">Tambah Barang</h2><button class="close" id="closeModal">✕</button></div><div id="modalBody"></div></div></div>

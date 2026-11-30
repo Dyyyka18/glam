@@ -26,7 +26,7 @@ Struktur zip ini mengikuti struktur folder Laravel. Cukup salin ke proyek Larave
    DB_USERNAME=root
    DB_PASSWORD=
 
-   GLAM_PASSWORD=1234
+   GLAM_PASSWORD=isi-password-sendiri
    ```
 5. Buat tabel dan isi kategori awal, lalu jalankan:
    ```
@@ -34,7 +34,7 @@ Struktur zip ini mengikuti struktur folder Laravel. Cukup salin ke proyek Larave
    php artisan db:seed --class=GlamSeeder
    php artisan serve
    ```
-6. Buka http://127.0.0.1:8000 dan masuk dengan password `1234`.
+6. Buka http://127.0.0.1:8000 dan masuk dengan password dari `GLAM_PASSWORD`.
 
 ## Catatan
 - Supabase tidak dipakai lagi; data disimpan di MySQL.

@@ -1,0 +1,14 @@
+/vendor
+.env
+/storage/logs/*.log
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/cache/data/*
+!/storage/framework/sessions/.gitkeep
+!/storage/framework/views/.gitkeep
+!/storage/framework/cache/data/.gitkeep
+._*
+.DS_Store
+.env.*
+!.env.example
+/database/*.sql
