@@ -9,3 +9,6 @@
 !/storage/framework/cache/data/.gitkeep
 ._*
 .DS_Store
+.env.*
+!.env.example
+/database/*.sql

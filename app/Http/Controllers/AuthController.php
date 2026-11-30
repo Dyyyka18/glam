@@ -16,7 +16,13 @@ class AuthController extends Controller
     {
         $password = (string) $request->input('password', '');
 
-        if (! hash_equals((string) config('glam.password'), $password)) {
+        $expected = (string) config('glam.password');
+
+        if ($expected === '') {
+            return response()->json(['message' => 'GLAM_PASSWORD belum diatur di server'], 503);
+        }
+
+        if (! hash_equals($expected, $password)) {
             return response()->json(['message' => 'Password salah'], 422);
         }
 

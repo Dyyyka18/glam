@@ -11,4 +11,4 @@
    php artisan db:seed --class=GlamSeeder
    php artisan serve
    ```
-3. Buka http://127.0.0.1:8000 — password: `1234` (ubah lewat `GLAM_PASSWORD` di `.env`).
+3. Buka http://127.0.0.1:8000 — masuk dengan password yang kamu isi di `GLAM_PASSWORD` pada file `.env` (wajib diisi).
