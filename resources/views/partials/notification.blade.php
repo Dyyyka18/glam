@@ -1,0 +1,1 @@
+<div class="notifcard" id="notifcard"><div style="font-size:20px">⚠️</div><div style="flex:1"><b id="notifTitle"></b><p id="notifText"></p><button class="btn primary" onclick="goLow()">Lihat Stok Menipis →</button></div><button class="notifx" onclick="closeNotif()" title="Tutup">✕</button></div>

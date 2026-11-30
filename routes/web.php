@@ -1,20 +1,23 @@
 <?php
 
-use App\Http\Controllers\GlamController;
+use App\Http\Controllers\AuthController;
+use App\Http\Controllers\BarangController;
+use App\Http\Controllers\DataController;
+use App\Http\Controllers\StokController;
 use App\Http\Middleware\GlamAuth;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', [GlamController::class, 'index']);
-Route::post('/login', [GlamController::class, 'login']);
-Route::post('/logout', [GlamController::class, 'logout']);
+Route::get('/', [AuthController::class, 'index']);
+Route::post('/login', [AuthController::class, 'login']);
+Route::post('/logout', [AuthController::class, 'logout']);
 
 Route::middleware(GlamAuth::class)->prefix('api')->group(function () {
-    Route::get('/data', [GlamController::class, 'data']);
+    Route::get('/data', [DataController::class, 'index']);
 
-    Route::post('/barang', [GlamController::class, 'storeBarang']);
-    Route::put('/barang/{id}', [GlamController::class, 'updateBarang']);
-    Route::delete('/barang/{id}', [GlamController::class, 'destroyBarang']);
+    Route::post('/barang', [BarangController::class, 'store']);
+    Route::put('/barang/{id}', [BarangController::class, 'update']);
+    Route::delete('/barang/{id}', [BarangController::class, 'destroy']);
 
-    Route::post('/stok-masuk', [GlamController::class, 'stokMasuk']);
-    Route::post('/stok-keluar', [GlamController::class, 'stokKeluar']);
+    Route::post('/stok-masuk', [StokController::class, 'masuk']);
+    Route::post('/stok-keluar', [StokController::class, 'keluar']);
 });

@@ -1,0 +1,1 @@
+function closeModal(){document.getElementById('modalback').style.display='none'}document.getElementById('closeModal').onclick=closeModal;document.getElementById('modalback').onclick=e=>{if(e.target.id==='modalback')closeModal()};
